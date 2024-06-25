@@ -1,0 +1,1 @@
+Dev by [Minh Thang](https://github.com/thangved). All right reserved
